@@ -1,0 +1,8 @@
+{
+  "name": "AEGIS OS v4.2",
+  "description": "Neural Grid Command Core. Autonomous threat detection, real-time sensor fusion, and AI-driven tactical response for smart city defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
